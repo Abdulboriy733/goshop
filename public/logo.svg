@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e6b5" />
+      <stop offset="100%" stop-color="#3e6b4e" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4a373" />
+      <stop offset="100%" stop-color="#8c6239" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Monogram Icon -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="80" height="80" rx="20" fill="#18181b" stroke="url(#grad2)" stroke-width="3"/>
+    <path d="M 25 30 L 40 15 L 55 30 M 40 15 L 40 65 M 25 50 L 40 65 L 55 50" stroke="url(#grad1)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="40" cy="40" r="12" fill="url(#grad2)" opacity="0.8"/>
+  </g>
+  
+  <!-- Brand Text -->
+  <text x="120" y="76" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="56" fill="#ffffff" letter-spacing="4">GO<tspan fill="url(#grad1)">SHOP</tspan></text>
+  <text x="122" y="98" font-family="'Georgia', serif" font-size="14" fill="#d4a373" letter-spacing="8">STUDIO CLOTHING</text>
+</svg>
